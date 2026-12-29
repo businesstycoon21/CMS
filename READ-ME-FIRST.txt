@@ -1,0 +1,17 @@
+CUSTOMER LEDGER - PC EDITION
+
+1. Extract this folder to your PC (for example, Documents\Customer Ledger).
+2. Open the folder and double-click "Open Customer Ledger.bat".
+3. Open the software in Google Chrome or Microsoft Edge.
+4. In the software, open Backup & Data.
+5. Click "Choose / create PC data file".
+6. Select your Documents\Customer Ledger folder and save as Customer-Ledger-Data.json.
+7. From now on, every saved customer, product rate and transaction is written to this data file automatically.
+
+IMPORTANT:
+- Keep Customer-Ledger.html and Customer-Ledger-Data.json in the same folder if possible.
+- Do not rename or move the data file after connecting it.
+- Keep regular backup copies using Backup & Data > Download backup (.json).
+- To move to another PC, copy the data file and connect it in the software on the other PC, or import a backup.
+- This is an offline PC application. It does not sync to the internet or between devices automatically.
+- Use Chrome or Microsoft Edge. The direct PC file connection uses browser file access permissions.
